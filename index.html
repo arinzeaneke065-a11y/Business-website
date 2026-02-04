@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maria Claire Nails & Beauty Salon Abuja</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header>
+    <h1>Maria Claire Salon</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">About</a>
+      <a href="contact">Book</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <img src="images/Maria Claire Banner.jpeg" alt="Salon Banner">
+    <div class="hero-text">
+    <h2>Luxury Nails & Beauty Care in Abuja</h2>
+    <p>Where beauty meets perfection</p>
+    <p>Your trusted nail & beaty experts in Nigeria</p>
+    <a href="#contact" class="btn">Book Appointment</a>
+    </div>
+  </section>
+
+<section class="services" id="services">
+  <h2>Our Services</h2>
+
+  <div class="service-box">
+
+    <div class="card">
+      <img src="images/Manicure.jpg" alt="Manicure service">
+      <h3>Manicure</h3>
+      <p>Classic & gel nail treatments</p>
+    </div>
+
+    <div class="card">
+      <img src="images/pedicure.jpg" alt="Pedicure service">
+      <h3>Pedicure</h3>
+      <p>Relaxing foot care services</p>
+    </div>
+
+    <div class="card">
+      <img src="images/Nail Art.jpeg" alt="Nail art designs">
+      <h3>Nail Art</h3>
+      <p>Custom creative designs</p>
+    </div>
+
+    <div class="card">
+      <img src="images/Makeup Art 2.jpeg" alt="Makeup Art">
+      <h3>Makeup Art</h3>
+      <p>Professional Makeup Services</p>
+    </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <h2>Our Work</h2>
+  <div class="gallery-box">
+
+    <img src="images/Nail Art2.jpeg" alt="salon Work">
+    <img src="images/salon 2.jpg" alt="salon Work">
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Book With Us</h2>
+  <p>📍 Dape, along Karmo road, FCT Abuja</p>
+  <p>📞+2349060433988</p>
+  <p>📧 Email: ogbechemaria96@gmail.com</p>
+
+  <a class="btn" href="https://wa.me/+2349060433988">Book on Whatsapp</a>
+</section>
+
+
+<section class="booking" id="booking">
+  <h2>Book Your Appointment</h2>
+
+  <form>
+    <input type="text" placeholder="Full Name" required>
+    <input type="tel" placeholder="Phone Number" required>
+
+    <select required>
+      <option value="">Select Service</option>
+      <option>Manicure</option>
+      <option>Pedicure</option>
+      <option>Nail Art</option>
+      <option>Hair Styling</option>
+      <option>Makeup</option>
+    </select>
+
+    <input type="date" required>
+    <input type="time" name="time" required>
+    <input type="hidden" name="_captcha" value="true">
+    <input type="hidden" name="_captcha" value="true">
+
+
+
+    <textarea placeholder="Additional message"></textarea>
+
+    <button type="submit">Book Now</button>
+  </form>
+</section>
+
+<p id="successMsg" style="display:none; color:green; font-weight:bold;">
+  ✅ Appointment booked successfully! We will contact you shortly.
+</p>
+
+<script>
+function showMessage(){
+  setTimeout(()=>{
+    document.getElementById("successMsg").style.display="block";
+  },500);
+}
+</script>
+
+
+<footer>
+  <p>© 2026 Maria Claire Beauty Salon Abuja</p>
+</footer>
+
+</body>
+</html>
